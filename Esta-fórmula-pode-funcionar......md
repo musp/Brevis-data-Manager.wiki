@@ -1,5 +1,5 @@
 # Brevis-data-Manager 
-## Ao gerenciar um framework em backend acredito devemos analisar alguns passos
+## Ao gerenciar este projeto em backend, devemos analisar alguns passos.
 ### 1 - Banco de dados OK
 ### 2 - Xmls OK 
 obs.: Se implementámos como string em classes, lembrar que as conexões só podem ser alteradas antes de fechar em uma DLL.
